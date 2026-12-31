@@ -44,6 +44,6 @@ title: 插件安装
 ## 前端
 
 1. 获取插件仓库源码并下载
-2. 将下载的源码文件夹拷贝到 `apps/web-antd/src/plugins` 目录下（插件文件夹需要删除 `_ui` 后缀）
+2. 将下载的源码文件夹拷贝到 `apps/web-antdv-next/src/plugins` 目录下（插件文件夹需要删除 `_ui` 后缀）
 3. 根据插件说明（README.md）进行相关配置
 4. 重启服务
